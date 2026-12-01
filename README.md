@@ -11,5 +11,5 @@ A cross-platform mobile and web application built with **Flutter** and **Dart** 
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/bkfatimazahrae/IA-APP.git](https://github.com/bkfatimazahrae/IA-APP.git)
+   git clone https://github.com/bkfatimazahrae/IA-APP.git
    cd IA-APP
